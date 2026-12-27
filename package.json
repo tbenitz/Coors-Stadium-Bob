@@ -1,0 +1,8 @@
+{
+  "name":"coors-stadium-bob",
+  "version":"0.1.0",
+  "private":true,
+  "scripts":{"build":"node build.mjs","model":"python3 model/build.py","test":"TEST=1 node build.mjs && python3 test.py"},
+  "dependencies":{"three":"0.180.0"},
+  "devDependencies":{"esbuild":"0.25.9"}
+}

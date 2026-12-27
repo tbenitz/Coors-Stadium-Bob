@@ -1,0 +1,11 @@
+# two-wheel feeder, opens toward negative Y
+legs=join([tube([(0,0,.94),(.59*cos(i*2*pi/3),.59*sin(i*2*pi/3),.05)],.041,segs=8) for i in range(3)]) | mat(color="#243844")
+feet=cyl(.094,.086,z0=0,at=[(.59*cos(i*2*pi/3),.59*sin(i*2*pi/3),0) for i in range(3)],segs=12) | mat(color="#172025")
+mast=cyl(.072,.68,z0=.62,segs=12) | mat(color="#83969c")
+motor=box(.52,.5,.67,at=(0,.24,1.42)) | bevel(all,.055,2) | mat(color="#612fa2")
+tires=cyl(.205,.165,axis=x,at=[(0,-.13,z) for z in [1.23,1.73]]) | mat(color="#17222b")
+rims=cyl(.128,.194,axis=x,at=[(0,-.13,z) for z in [1.23,1.73]]) | mat(color="#afb5ba")
+mount=box(.045,.56,.78,at=[(x,.063,1.475) for x in [-.155,.155]]) | bevel(all,.018) | mat(color="#ffb63c")
+hubs=cyl(.054,.40,axis=x,at=[(0,-.13,z) for z in [1.23,1.73]],segs=12) | mat(color="#2a3645")
+hopper=cone(.08,.28,.38,z0=1.71,at=(0,.32,0),segs=16) | shell(.018,open_top=true) | mat(color="#a7aeb3")
+ammo=sphere(.045,segs=10,at=[(.17*cos(i*.785),.32+.17*sin(i*.785),2.08) for i in range(8)]) | mat(color="#fafaf2")

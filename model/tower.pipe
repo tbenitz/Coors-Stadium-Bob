@@ -1,0 +1,5 @@
+# steel lamp gantry, infield side -y
+posts=box(.22,.26,10,z0=0,at=[(x,0,0) for x in (-5,0,5)]) | mat(color="#2d4947")
+braces=join([tube([(x,0,0),(x+5,0,5.5)],.087,segs=6) for x in (-5,0)]) | mat(color="#476660")
+frame=box(13.9,.48,4.65,z0=5.5) | mat(color="#304443")
+lamps=cyl(.32,.24,axis=y,at=[(x*.85,-.32,6.1+y*.88) for x in range(-7,8) for y in range(5)],segs=8) | mat(color="#fff6d9")
